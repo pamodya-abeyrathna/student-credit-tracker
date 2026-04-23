@@ -1,0 +1,83 @@
+.wrapper {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fileInfo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  margin-bottom: 1rem;
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+
+.filename {
+  color: var(--text);
+  font-family: var(--mono);
+  font-size: 11px;
+}
+
+.meta {
+  color: var(--text3);
+}
+
+.legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.legendItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--text2);
+}
+
+.dPass, .dFail, .dResit {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+}
+
+.dPass { background: var(--pass); }
+.dFail { background: var(--fail); }
+.dResit { background: var(--resit); }
+
+.levels {
+  margin-bottom: 1rem;
+}
+
+.resetRow {
+  text-align: center;
+  padding: 0.5rem 0 1rem;
+}
+
+.resetBtn {
+  background: none;
+  border: 1px solid var(--border2);
+  border-radius: var(--radius-sm);
+  color: var(--text2);
+  font-size: 13px;
+  font-family: var(--font);
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.resetBtn:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}
