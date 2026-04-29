@@ -1,0 +1,56 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0f1117;
+  --bg2: #181b23;
+  --bg3: #1e2130;
+  --bg4: #252840;
+  --border: #2a2d3e;
+  --border2: #343750;
+  --text: #e8eaf6;
+  --text2: #9398b8;
+  --text3: #5c6080;
+  --accent: #5b7fff;
+  --accent2: #3d5ce0;
+  --pass: #4caf7d;
+  --pass-bg: #0d2818;
+  --pass-text: #6edda0;
+  --fail: #e05757;
+  --fail-bg: #2a0f0f;
+  --fail-text: #f08080;
+  --resit: #e0a030;
+  --resit-bg: #2a1a00;
+  --resit-text: #f0c060;
+  --merged: #8b6eff;
+  --merged-bg: #1a1030;
+  --merged-text: #b8a0ff;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --font: 'Sora', sans-serif;
+  --mono: 'DM Mono', monospace;
+}
+
+html, body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track { background: var(--bg2); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }

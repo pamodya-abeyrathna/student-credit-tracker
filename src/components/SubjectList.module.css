@@ -1,0 +1,109 @@
+.list {
+  list-style: none;
+  padding: 8px 1.25rem;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 5px;
+}
+
+.pass { background: var(--pass); }
+.fail { background: var(--fail); }
+.resit { background: var(--resit); }
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 2px;
+}
+
+.code {
+  font-family: var(--mono);
+  font-size: 11px;
+  color: var(--text2);
+}
+
+.altCode {
+  font-family: var(--mono);
+  font-size: 10px;
+  color: var(--text3);
+}
+
+.mergedTag {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background: var(--merged-bg);
+  color: var(--merged-text);
+  border: 1px solid var(--merged);
+  opacity: 0.8;
+}
+
+.name {
+  font-size: 12px;
+  color: var(--text);
+  line-height: 1.4;
+}
+
+.attempts {
+  font-size: 10px;
+  color: var(--text3);
+  margin-top: 2px;
+}
+
+.badge {
+  font-size: 11px;
+  font-family: var(--mono);
+  padding: 2px 8px;
+  border-radius: 4px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.badge.pass {
+  background: var(--pass-bg);
+  color: var(--pass-text);
+  border: 1px solid var(--pass);
+}
+
+.badge.fail {
+  background: var(--fail-bg);
+  color: var(--fail-text);
+  border: 1px solid var(--fail);
+}
+
+.badge.resit {
+  background: var(--resit-bg);
+  color: var(--resit-text);
+  border: 1px solid var(--resit);
+}
+
+.empty {
+  text-align: center;
+  padding: 1.5rem;
+  font-size: 13px;
+  color: var(--text3);
+}

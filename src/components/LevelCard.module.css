@@ -1,0 +1,131 @@
+.card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin-bottom: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.card:hover {
+  border-color: var(--border2);
+}
+
+.header {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0.9rem 1.25rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  font-family: var(--font);
+  color: var(--text);
+}
+
+.badge {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 600;
+  font-family: var(--mono);
+  flex-shrink: 0;
+}
+
+.l3 { background: #2a2060; color: #b0a0ff; }
+.l4 { background: #0a2820; color: #60dda0; }
+.l5 { background: #0a1c30; color: #60a8f0; }
+.l6 { background: #2a1008; color: #f0a060; }
+.l7 { background: #1a2808; color: #a0d060; }
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.pills {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+.passPill, .failPill, .resitPill {
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.passPill {
+  background: var(--pass-bg);
+  color: var(--pass-text);
+  border: 1px solid rgba(76, 175, 125, 0.3);
+}
+
+.failPill {
+  background: var(--fail-bg);
+  color: var(--fail-text);
+  border: 1px solid rgba(224, 87, 87, 0.3);
+}
+
+.resitPill {
+  background: var(--resit-bg);
+  color: var(--resit-text);
+  border: 1px solid rgba(224, 160, 48, 0.3);
+}
+
+.chevron {
+  color: var(--text3);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.chevron.open {
+  transform: rotate(180deg);
+}
+
+.body {
+  border-top: 1px solid var(--border);
+}
+
+.tabs {
+  display: flex;
+  border-bottom: 1px solid var(--border);
+  padding: 0 1.25rem;
+  overflow-x: auto;
+  gap: 0;
+}
+
+.tab {
+  padding: 8px 14px;
+  font-size: 12px;
+  font-family: var(--font);
+  color: var(--text3);
+  background: none;
+  border: none;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+
+.tab:hover {
+  color: var(--text2);
+}
+
+.activeTab {
+  color: var(--text) !important;
+  border-bottom-color: var(--accent);
+  font-weight: 500;
+}
+
+.lOther { background: #1e2020; color: #808080; border: 1px solid #404040; }
